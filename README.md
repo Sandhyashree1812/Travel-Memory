@@ -413,32 +413,34 @@ App.js
    PS C:\Users\sandy\Git Travelmemory\TravelMemory\frontend> npm.cmd start
 
 
-<img width="572" height="116" alt="image" src="https://github.com/user-attachments/assets/dc3b259f-650b-46c0-9668-be47e3f3ada9" />
-
-
------------------------------- 
 
 
 <img width="446" height="45" alt="image" src="https://github.com/user-attachments/assets/c9f797da-b05a-49d8-8c3b-1828a7915627" />
 
 
------------------------------- 
-
 
 <img width="437" height="21" alt="image" src="https://github.com/user-attachments/assets/640091af-7c07-4abb-a2ee-c629a75a0ac9" />
 
 
-------------------------- 
+-------------------------  
+
+11. Open in the browser: http://localhost:3000, Home Page is seen:
+    
+
+ 
+<img width="572" height="116" alt="image" src="https://github.com/user-attachments/assets/dc3b259f-650b-46c0-9668-be47e3f3ada9" /> 
+
+
+-------------------------------------- 
+
+
+12. Add experiences and submit:
 
 <img width="649" height="449" alt="image" src="https://github.com/user-attachments/assets/bf126c9d-2c7a-490e-b8c9-f0353e325727" />
 
 ------------------------- 
 
 
-<img width="273" height="42" alt="image" src="https://github.com/user-attachments/assets/cb9f6aba-12e8-41a9-9dd3-026aebc5b029" /> 
-
-
--------------------------- 
 
 <img width="916" height="425" alt="Screenshot 2026-07-18 210619" src="https://github.com/user-attachments/assets/196d9190-62c6-46ce-a132-dcc8cb29e5b6" />
 
@@ -454,13 +456,16 @@ App.js
 
 ---------------------------- 
 
+The json file is shown with the added details:
 
 <img width="915" height="423" alt="Screenshot 2026-07-18 211919" src="https://github.com/user-attachments/assets/da07a67d-9e3a-49dc-810e-85f557bc5dbb" />
 
 
-============================ 
+===========================================
 
+The Travel Memory assignment is completed
 
+=============================================
 
 
 
