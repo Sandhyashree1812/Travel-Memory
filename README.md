@@ -177,6 +177,8 @@ We don't store passwords or connection strings in the code because:
 
 <img width="811" height="108" alt="image" src="https://github.com/user-attachments/assets/15d40ec0-e665-42c0-80fd-c59909112a4c" />
 
+<img width="1621" height="209" alt="image" src="https://github.com/user-attachments/assets/54d38cdb-3338-4e2f-8292-56b59d9d721d" />
+
 
 ========================================  
 
