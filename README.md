@@ -154,7 +154,6 @@ Steps to clone:
 
 
 
-<img width="188" height="171" alt="image" src="https://github.com/user-attachments/assets/36a90641-1050-4e46-a947-90c525d1de98" />
 
 
 TravelMemory/
@@ -187,14 +186,7 @@ What each folder/file does :
 
 
 
-| File/Folder    | Purpose                                                                      |
-| -------------- | ---------------------------------------------------------------------------- |
-| controllers    | Contains the logic for handling requests (e.g., saving or retrieving trips). |
-| models         | Defines the structure of data stored in MongoDB using Mongoose schemas.      |
-| routes         | Maps API URLs (such as `/api/trips`) to controller functions.                |
-| index.js       | Starts the Express server and registers routes.                              |
-| conn.js        | Connects the application to MongoDB.                                         |
-| package.json   | Lists the backend dependencies and scripts.                                  |
+
 
 
 
