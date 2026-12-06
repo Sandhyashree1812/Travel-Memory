@@ -6,8 +6,6 @@
 
 Explanation:
 
---------------------------------------------------- 
-
 TravelMemory is a MERN stack web application that allows users to explore and manage travel-related information.
 Travel Memory is a web application which we are building to see how the front and backend are connecting.
 
@@ -15,8 +13,6 @@ Travel Memory is a web application which we are building to see how the front an
 
 Architecture:
 
-
-## TravelMemory Architecture
 
 ```text
                   +------------------+
