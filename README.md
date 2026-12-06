@@ -535,7 +535,7 @@ App.js
 
 ---------------------------- 
 
-The json file is shown with the added details:
+The Mongo DB gets updated with the trip details:
 
 <img width="915" height="423" alt="Screenshot 2026-07-18 211919" src="https://github.com/user-attachments/assets/da07a67d-9e3a-49dc-810e-85f557bc5dbb" />
 
